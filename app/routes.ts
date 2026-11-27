@@ -1,0 +1,28 @@
+import { type RouteConfig, index, route } from "@react-router/dev/routes";
+
+export default [
+  index("routes/home.tsx"),
+  route("discover", "routes/discover.tsx"),
+  route("discover/:slug", "routes/discover.$slug.tsx"),
+  route("brands", "routes/brands.tsx"),
+  route("brands/:slug", "routes/brands.$slug.tsx"),
+  route("stories", "routes/stories.tsx"),
+  route("stories/:slug", "routes/stories.$slug.tsx"),
+  route("lab", "routes/lab.tsx"),
+  route("lab/:slug", "routes/lab.$slug.tsx"),
+  route("compare", "routes/compare.tsx"),
+  route("compare/:slug", "routes/compare.$slug.tsx"),
+  route("guide", "routes/guide.tsx"),
+  route("guide/:slug", "routes/guide.$slug.tsx"),
+  route("wiki", "routes/wiki.tsx"),
+  route("wiki/:slug", "routes/wiki.$slug.tsx"),
+  route("journal", "routes/journal.tsx"),
+  route("journal/:slug", "routes/journal.$slug.tsx"),
+  route("search", "routes/search.tsx"),
+  route("methodology", "routes/methodology.tsx"),
+  route("about", "routes/about.tsx"),
+  route("disclosure", "routes/disclosure.tsx"),
+  route("privacy", "routes/privacy.tsx"),
+  route("terms", "routes/terms.tsx"),
+  route("contact", "routes/contact.tsx"),
+] satisfies RouteConfig;

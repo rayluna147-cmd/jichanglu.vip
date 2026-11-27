@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#F4F1FA"/>
+  <circle cx="200" cy="200" r="120" fill="none" stroke="#191721" stroke-width="6"/>
+  <ellipse cx="200" cy="200" rx="150" ry="54" transform="rotate(-30 200 200)" fill="none" stroke="#191721" stroke-width="4"/>
+  <rect x="172" y="172" width="56" height="56" transform="rotate(45 200 200)" fill="#191721"/>
+  <text x="24" y="372" fill="#191721" font-family="monospace" font-weight="700" font-size="18" letter-spacing="3">PULSE / 04</text>
+</svg>

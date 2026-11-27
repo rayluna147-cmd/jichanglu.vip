@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#191721"/>
+  <g opacity="0.22">
+    <line x1="0" y1="126" x2="1200" y2="126" stroke="#C4B5FF" stroke-width="1"/>
+    <line x1="0" y1="252" x2="1200" y2="252" stroke="#C4B5FF" stroke-width="1"/>
+    <line x1="0" y1="378" x2="1200" y2="378" stroke="#C4B5FF" stroke-width="1"/>
+    <line x1="0" y1="504" x2="1200" y2="504" stroke="#C4B5FF" stroke-width="1"/>
+    <line x1="240" y1="0" x2="240" y2="630" stroke="#C4B5FF" stroke-width="1"/>
+    <line x1="600" y1="0" x2="600" y2="630" stroke="#C4B5FF" stroke-width="1"/>
+    <line x1="960" y1="0" x2="960" y2="630" stroke="#C4B5FF" stroke-width="1"/>
+  </g>
+  <ellipse cx="870" cy="315" rx="280" ry="120" transform="rotate(-18 870 315)" fill="none" stroke="#FF3981" stroke-width="6"/>
+  <ellipse cx="870" cy="315" rx="230" ry="95" transform="rotate(22 870 315)" fill="none" stroke="#F7E651" stroke-width="4"/>
+  <circle cx="870" cy="315" r="56" fill="#FF3981"/>
+  <text x="80" y="150" fill="#F7E651" font-family="monospace" font-size="28" letter-spacing="6">JCL✳ / AFTERIMAGE — 残像空间</text>
+  <text x="80" y="295" fill="#F4F1FA" font-family="sans-serif" font-weight="900" font-size="118">机场录</text>
+  <text x="80" y="385" fill="#C4B5FF" font-family="sans-serif" font-weight="700" font-size="42">RECONNECT. 重新发现你的连接</text>
+  <text x="80" y="485" fill="#F4F1FA" opacity="0.85" font-family="sans-serif" font-size="26">机场推荐 · 六大品牌深度评测 · 真实套餐成本研究 · 客户端知识库</text>
+  <text x="80" y="555" fill="#FF3981" font-family="monospace" font-size="24">https://jichanglu.vip/</text>
+</svg>

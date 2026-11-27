@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520">
+  <rect width="520" height="520" fill="#191721"/>
+  <g opacity="0.16">
+    <line x1="0" y1="130" x2="520" y2="130" stroke="#F4F1FA" stroke-width="1"/>
+    <line x1="0" y1="260" x2="520" y2="260" stroke="#F4F1FA" stroke-width="1"/>
+    <line x1="0" y1="390" x2="520" y2="390" stroke="#F4F1FA" stroke-width="1"/>
+    <line x1="130" y1="0" x2="130" y2="520" stroke="#F4F1FA" stroke-width="1"/>
+    <line x1="260" y1="0" x2="260" y2="520" stroke="#F4F1FA" stroke-width="1"/>
+    <line x1="390" y1="0" x2="390" y2="520" stroke="#F4F1FA" stroke-width="1"/>
+  </g>
+  <ellipse cx="260" cy="260" rx="185" ry="70" transform="rotate(-24 260 260)" fill="none" stroke="#FF3981" stroke-width="8"/>
+            <ellipse cx="260" cy="260" rx="145" ry="52" transform="rotate(28 260 260)" fill="none" stroke="#F7E651" stroke-width="4"/>
+            <path d="M260 120 L282 238 L400 260 L282 282 L260 400 L238 282 L120 260 L238 238 Z" fill="#F4F1FA"/>
+  <text x="34" y="54" fill="#F7E651" font-family="monospace" font-size="18" letter-spacing="3">01 / PRIMARY</text>
+  <text x="34" y="454" fill="#F4F1FA" font-family="sans-serif" font-weight="900" font-size="44">光年梯</text>
+  <text x="34" y="488" fill="#FF3981" font-family="monospace" font-size="18" letter-spacing="2">GUANGNIANTI · ¥18 · 120GB</text>
+</svg>

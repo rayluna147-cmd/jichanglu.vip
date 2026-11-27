@@ -1,0 +1,57 @@
+/* AFTERIMAGE — 残像空间 Design Tokens */
+:root {
+  /* Core Palette */
+  --color-pink: #FF3981;
+  --color-yellow: #F7E651;
+  --color-purple: #C4B5FF;
+  --color-ink: #191721;
+  --color-porcelain: #F4F1FA;
+
+  /* Semantic Surfaces */
+  --bg-base: var(--color-porcelain);
+  --bg-dark: var(--color-ink);
+  --bg-accent-pink: var(--color-pink);
+  --bg-accent-yellow: var(--color-yellow);
+  --bg-accent-purple: var(--color-purple);
+
+  --text-primary: var(--color-ink);
+  --text-muted: #4A4458;
+  --text-inverse: var(--color-porcelain);
+  --text-inverse-muted: #BEB6D1;
+
+  --border-ink: #191721;
+  --border-subtle: rgba(25, 23, 33, 0.14);
+  --border-inverse: rgba(244, 241, 250, 0.22);
+
+  /* Typography */
+  --font-display: "Space Grotesk", "Syne", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-heading: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Spacing & Layout */
+  --container-max: 1380px;
+  --reading-max: 820px;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6.5rem;
+
+  /* Motion */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snap: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-mid: 360ms;
+  --dur-slow: 720ms;
+
+  /* Z-index layers (strictly preventing animation overlap) */
+  --z-bg: 1;
+  --z-orbit: 10;
+  --z-safe-content: 30;
+  --z-controls: 40;
+  --z-nav: 80;
+  --z-modal: 100;
+  --z-cursor: 120;
+}
