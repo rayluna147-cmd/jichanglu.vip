@@ -1,3 +1,5 @@
+import { buildDeepKeywordSections } from "./longform";
+
 export interface JournalArticle {
   slug: string;
   title: string;
@@ -481,33 +483,19 @@ export const JOURNAL_ARTICLES: JournalArticle[] = SEEDS.map((s) => ({
   description: `${s.lead} ${s.angle}`,
   category: s.category,
   keyword: s.keyword,
-  updatedAt: "2026-11-27",
-  readingMinutes: 5,
+  updatedAt: "2026-11-28",
+  readingMinutes: 12,
   lead: s.lead,
   relatedBrands: s.relatedBrands,
-  sections: [
-    {
-      heading: "一、核心结论与背景拆解",
-      paragraphs: [
-        s.lead,
-        s.angle,
-        "在机场录（jichanglu.vip）的内容体系中，所有套餐数据均严格对应六个收录品牌的折前月付基础资料：光年梯（18元/120GB，GNT80）、极连云（18元/100GB，JLY888）、快狸（15元/50GB，kl888）、速界（15元/50GB，sujie888）、边缘节点（25元/100GB，xk808）与可信云（15元/60GB，kxy80）。我们不根据优惠码推算折后价，也不虚构未经核实的测速指标。",
-      ],
-    },
-    {
-      heading: "二、实际选购与操作建议",
-      paragraphs: [
-        s.advice,
-        "无论你最终选择哪一个档位，都建议遵循三项基本原则：第一，优先月付起步，在自己常用的宽带与晚高峰时段实测 7 天以上；第二，在 Clash Verge Rev、Shadowrocket 或 sing-box 中启用规则分流（Rule Mode），避免国内流量误走代理造成配额浪费；第三，在结账页手动核对专属优惠码的实时抵扣金额与官网最新条款。",
-      ],
-    },
-    {
-      heading: "三、进一步对比与延伸阅读",
-      paragraphs: [
-        "如果你想直观拖动预算滑块或按单位流量成本重新排序，可以直接进入本站的「套餐研究中心（/lab/）」或「品牌比较中心（/compare/）」，也可以查看六个品牌的独立档案与约 2500 字深度评测。",
-      ],
-    },
-  ],
+  sections: buildDeepKeywordSections({
+    keyword: s.keyword,
+    title: s.title,
+    category: s.category,
+    lead: s.lead,
+    angle: s.angle,
+    advice: s.advice,
+    relatedBrands: s.relatedBrands,
+  }),
 }));
 
 export function getArticleBySlug(slug: string): JournalArticle | undefined {
