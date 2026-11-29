@@ -475,6 +475,16 @@ const SEEDS: ArticleSeed[] = [
     advice: "善用本站的动态套餐工作台与品牌档案，结合自身月付实测做出独立决定。",
     relatedBrands: ["guangnianti", "jilianyun", "kuaili", "sujie", "edgenova", "kexinyun"],
   },
+  {
+    slug: "airport-renewal-and-refund-pitfalls",
+    title: "机场续费、退款与跑路避坑全指南：月付风控与六大品牌下单前核验实操",
+    category: "风险与对比",
+    keyword: "机场避坑指南",
+    lead: "多数用户在机场消费中踩坑，并不是因为买贵了几块钱，而是因为忽略了自动续费规则、退款门槛、节点倍率与单一依赖风险。",
+    angle: "把单次试错预算锁定在 15–25 元月付区间，并在付款前逐项核验优惠码实时折后价、重置周期与工单响应，能规避 90% 以上的常见消费纠纷。",
+    advice: "坚持月付起步、保留主备双线（如 18 元主力档光年梯/极连云 + 15 元备用档快狸/速界/可信云），并定期检查订阅健康度与官网公告。",
+    relatedBrands: ["guangnianti", "jilianyun", "kuaili", "sujie", "edgenova", "kexinyun"],
+  },
 ];
 
 export const JOURNAL_ARTICLES: JournalArticle[] = SEEDS.map((s) => ({
@@ -483,7 +493,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = SEEDS.map((s) => ({
   description: `${s.lead} ${s.angle}`,
   category: s.category,
   keyword: s.keyword,
-  updatedAt: "2026-11-28",
+  updatedAt: s.slug === "airport-renewal-and-refund-pitfalls" ? "2026-11-29" : "2026-11-28",
   readingMinutes: 12,
   lead: s.lead,
   relatedBrands: s.relatedBrands,
