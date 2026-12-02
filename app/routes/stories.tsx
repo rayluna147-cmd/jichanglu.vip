@@ -7,8 +7,8 @@ import { PixelTransition } from "~/components/reactbits/PixelTransition";
 
 export function meta() {
   return [
-    { title: "六大品牌深度评测：光年梯、极连云、快狸、速界、边缘节点与可信云 | 机场录" },
-    { name: "description", content: "六篇独立原创深度品牌评测，基于真实折前月付价格、标称流量与优惠码，拒绝模板化吹捧与虚构测速。" },
+    { title: `品牌深度评测（共 ${BRAND_REVIEWS.length} 篇）：透明参数与下单前核查清单 | 机场录` },
+    { name: "description", content: "持续更新的独立原创深度品牌评测库，基于真实折前月付价格、标称流量与优惠码，拒绝模板化吹捧与虚构测速。" },
     { tagName: "link", rel: "canonical", href: `${SITE.domain}/stories/` },
   ];
 }
@@ -18,7 +18,7 @@ export default function StoriesPage() {
     <>
       <section style={{ background: "#C4B5FF", color: "#191721", padding: "3.5rem 0", borderBottom: "4px solid #191721" }}>
         <div className="container">
-          <div className="mono-tag">REVIEW GALLERY / 六篇独立深度评测</div>
+          <div className="mono-tag">REVIEW GALLERY / 持续更新的独立深度评测（共 {BRAND_REVIEWS.length} 篇）</div>
           <h1 className="display-giant" style={{ fontSize: "clamp(2.2rem, 5vw, 4rem)", margin: "0.4rem 0 0.8rem" }}>
             深度评测展览
           </h1>

@@ -8,8 +8,13 @@ import { Magnet } from "./reactbits/Magnet";
 type SortMode = "editorial" | "price-asc" | "price-desc" | "data-desc" | "unit-asc";
 
 export function PriceGameWorkbench() {
-  const [maxBudget, setMaxBudget] = useState<number>(25);
-  const [minData, setMinData] = useState<number>(50);
+  const minPrice = Math.min(...BRANDS.map((b) => b.priceMonthly));
+  const maxPrice = Math.max(...BRANDS.map((b) => b.priceMonthly));
+  const minDataBound = Math.min(...BRANDS.map((b) => b.dataGB));
+  const maxDataBound = Math.max(...BRANDS.map((b) => b.dataGB));
+
+  const [maxBudget, setMaxBudget] = useState<number>(maxPrice);
+  const [minData, setMinData] = useState<number>(minDataBound);
   const [sortMode, setSortMode] = useState<SortMode>("editorial");
 
   const filtered = useMemo(() => {
@@ -45,17 +50,17 @@ export function PriceGameWorkbench() {
           <input
             id="budget-slider"
             type="range"
-            min={15}
-            max={25}
+            min={minPrice}
+            max={maxPrice}
             step={1}
             value={maxBudget}
             onChange={(e) => setMaxBudget(Number(e.target.value))}
             style={{ width: "100%", accentColor: "#FF3981" }}
           />
           <div className="mono-tag" style={{ display: "flex", justifyContent: "space-between", opacity: 0.72, marginTop: 4 }}>
-            <span>¥15</span>
-            <span>¥18</span>
-            <span>¥25</span>
+            <span>¥{minPrice}</span>
+            <span>¥{Math.round((minPrice + maxPrice) / 2)}</span>
+            <span>¥{maxPrice}</span>
           </div>
         </div>
 
@@ -66,17 +71,17 @@ export function PriceGameWorkbench() {
           <input
             id="data-slider"
             type="range"
-            min={50}
-            max={120}
+            min={minDataBound}
+            max={maxDataBound}
             step={10}
             value={minData}
             onChange={(e) => setMinData(Number(e.target.value))}
             style={{ width: "100%", accentColor: "#F7E651" }}
           />
           <div className="mono-tag" style={{ display: "flex", justifyContent: "space-between", opacity: 0.72, marginTop: 4 }}>
-            <span>50GB</span>
-            <span>100GB</span>
-            <span>120GB</span>
+            <span>{minDataBound}GB</span>
+            <span>{Math.round((minDataBound + maxDataBound) / 2)}GB</span>
+            <span>{maxDataBound}GB</span>
           </div>
         </div>
 

@@ -8,8 +8,8 @@ import { CouponCopyButton } from "~/components/CouponCopyButton";
 
 export function meta() {
   return [
-    { title: "六大品牌探索中心：光年梯、极连云、快狸、速界、边缘节点与可信云 | 机场录" },
-    { name: "description", content: "完整收录六个指定品牌的独立档案、折前月付价格、标称月流量、优惠码与官方推广入口。" },
+    { title: `品牌探索中心（当前收录 ${BRANDS.length} 家）：独立档案、套餐参数与优惠码 | 机场录` },
+    { name: "description", content: "持续更新的机场品牌档案库，收录各品牌折前月付价格、标称月流量、优惠码与官方推广入口。" },
     { tagName: "link", rel: "canonical", href: `${SITE.domain}/brands/` },
   ];
 }
@@ -21,7 +21,7 @@ export default function BrandsPage() {
     <>
       <section style={{ background: "#F7E651", color: "#191721", padding: "3.5rem 0", borderBottom: "4px solid #191721" }}>
         <div className="container">
-          <div className="mono-tag">BRAND ARCHIVE / 六大品牌固定推荐序列</div>
+          <div className="mono-tag">BRAND ARCHIVE / 持续扩充的品牌档案库（当前 {BRANDS.length} 家）</div>
           <h1 className="display-giant" style={{ fontSize: "clamp(2.2rem, 5vw, 4rem)", margin: "0.4rem 0 1rem" }}>
             品牌探索中心
           </h1>

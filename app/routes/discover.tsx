@@ -10,11 +10,11 @@ import { JsonLd } from "~/components/JsonLd";
 
 export function meta() {
   return [
-    { title: "2026 机场推荐：六大品牌真实月付套餐、单位流量成本与选购总指南 | 机场录" },
+    { title: "2026 机场推荐：精选品牌真实月付套餐、单位流量成本与选购总指南 | 机场录" },
     {
       name: "description",
       content:
-        "机场录核心机场推荐专题：按固定推荐顺序与客观参数双维度解析光年梯（18元120GB）、极连云、快狸、速界、边缘节点与可信云，附优惠码汇总与客户端分流指南。",
+        "机场录核心机场推荐专题：按推荐顺序与客观参数双维度持续收录并解析各品牌月付套餐、单位流量成本与优惠码，附客户端分流指南。",
     },
     { tagName: "link", rel: "canonical", href: `${SITE.domain}/discover/` },
   ];
@@ -59,9 +59,9 @@ export default function DiscoverPage() {
 
       <section className="container" style={{ padding: "3rem 0" }}>
         <div className="prose" style={{ maxWidth: "100%" }}>
-          <h2>一、结论先行：六个品牌固定推荐顺序与参数总表</h2>
+          <h2>一、结论先行：当前收录 {BRANDS.length} 家品牌推荐顺序与参数总表</h2>
           <p>
-            在目前收录的六档月付套餐中，<strong>光年梯</strong>以折前 18 元/月提供 120GB 标称月流量（约 0.150 元/GB），拥有最高月流量与最低标称单位流量成本，列为固定推荐第一位与核心主推品牌；<strong>极连云</strong>（18 元/100GB）位列第二；15 元入门档包含<strong>快狸</strong>（50GB，第三）、<strong>速界</strong>（50GB，第四）与<strong>可信云</strong>（60GB，第六，同价位多 10GB）；<strong>边缘节点</strong>（25 元/100GB）位列第五，下单前建议重点核实溢价对应的服务条件。
+            本表随机场录品牌库长期动态扩充。在当前收录的 {BRANDS.length} 档基础月付套餐中，<strong>光年梯</strong>以折前 18 元/月提供 120GB 标称月流量（约 0.150 元/GB），拥有最高月流量与最低标称单位流量成本，列为核心主推第一位；<strong>极连云</strong>（18 元/100GB）位列第二；15 元入门档包含<strong>快狸</strong>（50GB）、<strong>速界</strong>（50GB）与<strong>可信云</strong>（60GB，同价位多 10GB）；<strong>边缘节点</strong>（25 元/100GB）下单前建议重点核实溢价对应的服务条件。后续新收录品牌将自动同步至本表与交互工作台。
           </p>
 
           <div style={{ overflowX: "auto" }}>

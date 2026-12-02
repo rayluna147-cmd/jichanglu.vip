@@ -67,7 +67,7 @@ export function Layout({ children }: LayoutProps) {
 
             <div>
               <div className="mono-tag" style={{ color: "#C4B5FF", marginBottom: 12 }}>
-                六大品牌档案（固定顺序）
+                精选品牌档案（共 {BRANDS.length} 家）
               </div>
               <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 8, fontSize: "0.92rem" }}>
                 {BRANDS.map((b) => (
@@ -85,7 +85,7 @@ export function Layout({ children }: LayoutProps) {
                 知识库与工具
               </div>
               <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 8, fontSize: "0.92rem" }}>
-                <li><Link to="/stories/">六篇深度评测</Link></li>
+                <li><Link to="/stories/">品牌深度评测</Link></li>
                 <li><Link to="/guide/">客户端使用指南</Link></li>
                 <li><Link to="/wiki/">网络百科</Link></li>
                 <li><Link to="/journal/">全部编辑文章</Link></li>

@@ -18,11 +18,11 @@ import { JsonLd } from "~/components/JsonLd";
 
 export function meta() {
   return [
-    { title: "机场录（JCL.）— 2026 机场推荐、六大品牌深度评测与套餐成本研究" },
+    { title: "机场录（JCL.）— 2026 机场推荐、品牌深度评测与套餐成本研究" },
     {
       name: "description",
       content:
-        "机场录（jichanglu.vip）是以透明参数与真实套餐成本为核心的机场推荐平台，完整收录光年梯、极连云、快狸、速界、边缘节点与可信云的独立档案、深度评测、价格比较与客户端教程。",
+        "机场录（jichanglu.vip）是以透明参数与真实套餐成本为核心的机场推荐与长期评测平台，持续收录并更新各大机场品牌档案、深度评测、价格比较与客户端教程。",
     },
     { tagName: "link", rel: "canonical", href: `${SITE.domain}/` },
   ];
@@ -136,7 +136,7 @@ export default function HomePage() {
                 color: "#4A4458",
               }}
             >
-              机场推荐、六大品牌深度评测与真实月付套餐成本研究
+              机场推荐、品牌深度评测与真实月付套餐成本研究
             </h1>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 12, justifyContent: "center" }}>
               <Magnet strength={0.2}>
@@ -251,9 +251,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* SCENE C: THE SIX (Acid Yellow + Ink Black) */}
+      {/* SCENE C: FEATURED BRANDS (Acid Yellow + Ink Black) */}
       <section
-        aria-label="六大品牌探索空间"
+        aria-label="精选品牌探索空间"
         style={{
           background: "var(--color-yellow)",
           color: "var(--color-ink)",
@@ -264,13 +264,13 @@ export default function HomePage() {
         <div className="container">
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", gap: "1rem", marginBottom: "2rem" }}>
             <div>
-              <div className="mono-tag">SCENE C / THE SIX — 固定推荐序列</div>
+              <div className="mono-tag">SCENE C / FEATURED BRANDS — 持续更新的品牌档案库（当前 {BRANDS.length} 家）</div>
               <h2 className="display-giant" style={{ fontSize: "clamp(2rem, 4.5vw, 3.4rem)", margin: "0.4rem 0 0" }}>
-                六大品牌交互展台
+                精选品牌交互展台
               </h2>
             </div>
             <Link to="/brands/" className="btn-dark">
-              查看全部六大品牌档案
+              查看全部 {BRANDS.length} 家品牌档案
             </Link>
           </div>
 
@@ -379,7 +379,7 @@ export default function HomePage() {
               真实套餐价格与流量工作台
             </h2>
             <p style={{ margin: 0, maxWidth: 680, color: "var(--text-muted)" }}>
-              拖动预算滑块与月流量需求，实时重排六个收录品牌的真实折前月付参数。编辑推荐顺序与单位流量成本排序完全独立透明。
+              拖动预算滑块与月流量需求，实时重排当前收录的 {BRANDS.length} 个品牌真实折前月付参数。编辑推荐顺序与单位流量成本排序完全独立透明。
             </p>
           </div>
           <PriceGameWorkbench />
@@ -402,7 +402,7 @@ export default function HomePage() {
               <div>
                 <div className="mono-tag">SCENE E / REVIEW GALLERY</div>
                 <h2 className="display-giant" style={{ fontSize: "clamp(2rem, 4.2vw, 3.2rem)", margin: "0.4rem 0 0" }}>
-                  六篇独立品牌深度评测
+                  独立品牌深度评测（{BRAND_REVIEWS.length} 篇）
                 </h2>
               </div>
               <Link to="/stories/" className="btn-dark">进入评测总览</Link>
@@ -520,8 +520,8 @@ export default function HomePage() {
       <section aria-label="残像动态收尾" style={{ padding: "3.5rem 0 1rem", background: "#F4F1FA" }}>
         <ScrollVelocity
           texts={[
-            "JCL✳ 机场录 · 光年梯 ¥18/120GB · 极连云 ¥18/100GB · 快狸 ¥15/50GB · 速界 ¥15/50GB · 边缘节点 ¥25/100GB · 可信云 ¥15/60GB",
-            "AFTERIMAGE 残像空间 · 透明参数 · 独立评测 · 真实单位流量成本 · 月付起步 · RECONNECT.",
+            `JCL✳ 机场录 · ${BRANDS.map((b) => `${b.name} ¥${b.priceMonthly}/${b.dataGB}GB`).join(" · ")}`,
+            "AFTERIMAGE 残像空间 · 持续更新品牌档案 · 独立评测 · 真实单位流量成本 · 月付起步 · RECONNECT.",
           ]}
           baseVelocity={36}
           className="display-giant"
