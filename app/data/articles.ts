@@ -485,6 +485,16 @@ const SEEDS: ArticleSeed[] = [
     advice: "坚持月付起步、保留主备双线（如 18 元主力档光年梯/极连云 + 15 元备用档快狸/速界/可信云），并定期检查订阅健康度与官网公告。",
     relatedBrands: ["guangnianti", "jilianyun", "kuaili", "sujie", "edgenova", "kexinyun"],
   },
+  {
+    slug: "clash-verge-ai-streaming-rules-guide",
+    title: "Clash Verge Rev 精细分流教程：AI 工具、流媒体与国内直连规则配置全指南",
+    category: "客户端与排错",
+    keyword: "Clash Verge 分流规则",
+    lead: "同样一套 100GB–120GB 月付套餐，开启精细分流与使用全局代理的实际体验与流量寿命可能相差两倍以上。",
+    angle: "通过 Clash Verge Rev（Mihomo 内核）将 ChatGPT/Claude 等 AI 域名指向日/美/新节点、将高清流媒体指向低倍率大流量节点、将国内站点全部直连，既能避免地区受限报错，又能把月流量用在刀刃上。",
+    advice: "日常保持 Rule（规则）模式，善用策略组按业务分流，并根据自身月度耗流在 15 元入门档与 18 元百 GB 主力档之间理性匹配。",
+    relatedBrands: ["guangnianti", "jilianyun", "kexinyun"],
+  },
 ];
 
 export const JOURNAL_ARTICLES: JournalArticle[] = SEEDS.map((s) => ({
@@ -493,7 +503,12 @@ export const JOURNAL_ARTICLES: JournalArticle[] = SEEDS.map((s) => ({
   description: `${s.lead} ${s.angle}`,
   category: s.category,
   keyword: s.keyword,
-  updatedAt: s.slug === "airport-renewal-and-refund-pitfalls" ? "2026-11-29" : "2026-11-28",
+  updatedAt:
+    s.slug === "clash-verge-ai-streaming-rules-guide"
+      ? "2026-12-03"
+      : s.slug === "airport-renewal-and-refund-pitfalls"
+        ? "2026-11-29"
+        : "2026-11-28",
   readingMinutes: 12,
   lead: s.lead,
   relatedBrands: s.relatedBrands,
