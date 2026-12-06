@@ -16,14 +16,21 @@ import { PriceGameWorkbench } from "~/components/PriceGameWorkbench";
 import { CouponCopyButton } from "~/components/CouponCopyButton";
 import { JsonLd } from "~/components/JsonLd";
 
+const HOME_TITLE = "机场推荐｜2026稳定机场、性价比机场与选择指南 - 机场录";
+const HOME_DESCRIPTION =
+  "2026机场推荐指南，整理机场品牌评测、折前月付套餐价格、单位流量成本、线路类型、流量规则与客户端兼容信息，涵盖Clash Verge、Shadowrocket小火箭、Windows、macOS、Android及iOS客户端，帮助用户了解稳定机场与性价比机场选择标准、比较不同品牌的特点与使用场景。";
+
 export function meta() {
   return [
-    { title: "机场录（JCL.）— 2026 机场推荐、品牌深度评测与套餐成本研究" },
-    {
-      name: "description",
-      content:
-        "机场录（jichanglu.vip）是以透明参数与真实套餐成本为核心的机场推荐与长期评测平台，持续收录并更新各大机场品牌档案、深度评测、价格比较与客户端教程。",
-    },
+    { title: HOME_TITLE },
+    { name: "description", content: HOME_DESCRIPTION },
+    { property: "og:title", content: HOME_TITLE },
+    { property: "og:description", content: HOME_DESCRIPTION },
+    { property: "og:url", content: `${SITE.domain}/` },
+    { property: "og:type", content: "website" },
+    { property: "og:image", content: `${SITE.domain}/og-cover.svg` },
+    { name: "twitter:title", content: HOME_TITLE },
+    { name: "twitter:description", content: HOME_DESCRIPTION },
     { tagName: "link", rel: "canonical", href: `${SITE.domain}/` },
   ];
 }
@@ -130,13 +137,13 @@ export default function HomePage() {
             <h1
               style={{
                 margin: "0 auto 1.25rem",
-                fontSize: "clamp(1.1rem, 2vw, 1.38rem)",
-                lineHeight: 1.5,
-                fontWeight: 800,
-                color: "#4A4458",
+                fontSize: "clamp(1.25rem, 2.3vw, 1.6rem)",
+                lineHeight: 1.45,
+                fontWeight: 900,
+                color: "#191721",
               }}
             >
-              机场推荐、品牌深度评测与真实月付套餐成本研究
+              机场推荐：2026稳定机场、性价比机场与选择指南
             </h1>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 12, justifyContent: "center" }}>
               <Magnet strength={0.2}>
@@ -266,7 +273,7 @@ export default function HomePage() {
             <div>
               <div className="mono-tag">SCENE C / FEATURED BRANDS — 持续更新的品牌档案库（当前 {BRANDS.length} 家）</div>
               <h2 className="display-giant" style={{ fontSize: "clamp(2rem, 4.5vw, 3.4rem)", margin: "0.4rem 0 0" }}>
-                精选品牌交互展台
+                2026机场推荐与品牌选择指南
               </h2>
             </div>
             <Link to="/brands/" className="btn-dark">
@@ -376,7 +383,7 @@ export default function HomePage() {
           <div style={{ marginBottom: "2rem" }}>
             <div className="mono-tag" style={{ color: "#FF3981" }}>SCENE D / THE PRICE GAME</div>
             <h2 className="display-giant" style={{ fontSize: "clamp(2rem, 4.2vw, 3.2rem)", margin: "0.4rem 0 0.6rem" }}>
-              真实套餐价格与流量工作台
+              机场套餐价格与流量怎么比较？
             </h2>
             <p style={{ margin: 0, maxWidth: 680, color: "var(--text-muted)" }}>
               拖动预算滑块与月流量需求，实时重排当前收录的 {BRANDS.length} 个品牌真实折前月付参数。编辑推荐顺序与单位流量成本排序完全独立透明。
@@ -475,7 +482,7 @@ export default function HomePage() {
         <div className="container">
           <div className="mono-tag" style={{ color: "#FF3981" }}>SCENE F / KNOWLEDGE SPACE</div>
           <h2 className="display-giant" style={{ fontSize: "clamp(2rem, 4.2vw, 3.2rem)", margin: "0.4rem 0 2rem" }}>
-            专题索引、客户端指南与最新研究
+            Clash、小火箭与各平台客户端指南及线路知识
           </h2>
 
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "2rem" }}>
