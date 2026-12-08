@@ -495,6 +495,16 @@ const SEEDS: ArticleSeed[] = [
     advice: "日常保持 Rule（规则）模式，善用策略组按业务分流，并根据自身月度耗流在 15 元入门档与 18 元百 GB 主力档之间理性匹配。",
     relatedBrands: ["guangnianti", "jilianyun", "kexinyun"],
   },
+  {
+    slug: "shadowrocket-ai-streaming-routing-guide",
+    title: "Shadowrocket 小火箭 iOS 进阶分流指南：AI 工具地区锁定、流媒体省流与规则配置",
+    category: "客户端与排错",
+    keyword: "Shadowrocket 分流配置",
+    lead: "在 iPhone 与 iPad 上使用 Shadowrocket（小火箭）时，正确设置“全局路由 = 配置”并针对 AI 工具与流媒体域名做独立分组，是避免地区受限与流量偷跑的关键。",
+    angle: "相比全局代理把微信、国内视频和系统同步全部绕道海外，精细分流能将 50GB–120GB 月付套餐的真实可用时长提升一倍以上，并显著降低 iOS 网络扩展内存占用。",
+    advice: "导入订阅后优先开启配置模式，为 AI 服务锁定日本/新加坡/美国等非受限节点，并根据手机端月均视频与 AI 消耗在 15 元入门档与 18 元主力档间合理选型。",
+    relatedBrands: ["guangnianti", "jilianyun", "kuaili", "kexinyun"],
+  },
 ];
 
 export const JOURNAL_ARTICLES: JournalArticle[] = SEEDS.map((s) => ({
@@ -504,11 +514,13 @@ export const JOURNAL_ARTICLES: JournalArticle[] = SEEDS.map((s) => ({
   category: s.category,
   keyword: s.keyword,
   updatedAt:
-    s.slug === "clash-verge-ai-streaming-rules-guide"
-      ? "2026-12-03"
-      : s.slug === "airport-renewal-and-refund-pitfalls"
-        ? "2026-11-29"
-        : "2026-11-28",
+    s.slug === "shadowrocket-ai-streaming-routing-guide"
+      ? "2026-12-08"
+      : s.slug === "clash-verge-ai-streaming-rules-guide"
+        ? "2026-12-03"
+        : s.slug === "airport-renewal-and-refund-pitfalls"
+          ? "2026-11-29"
+          : "2026-11-28",
   readingMinutes: 12,
   lead: s.lead,
   relatedBrands: s.relatedBrands,
